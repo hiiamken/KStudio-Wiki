@@ -39,8 +39,8 @@ Hai mục `coinsengine` và `placeholder` ở trên chỉ là ví dụ — trong
 - Giới hạn là tổng số tiền **tích lũy** tối đa mà người chơi được cược trong chu kỳ. Mọi lần cược đều được tính, bất kể thắng hay thua: coinflip họ tạo, coinflip họ tham gia và ván chơi với bot.
 - Một lần cược bị từ chối nếu làm người chơi vượt giới hạn ngày hoặc tuần. Tin nhắn hiển thị mức giới hạn, số đã cược và số còn lại.
 - Tổng theo ngày được đặt lại lúc nửa đêm, tổng theo tuần vào thứ Hai (giờ server).
-- Coinflip bị hủy hoặc được hoàn tiền sau đó vẫn được tính vào tổng.
-- Tổng chỉ lưu trong bộ nhớ, nên restart server sẽ đặt lại. `/cf reload` thì không.
+- Coinflip bị hủy hoặc hết hạn sẽ trả lại số tiền đó vào tổng của người chơi.
+- Tổng được lưu trong database của plugin nên restart server không mất. `/cf reload` cũng không đặt lại.
 
 ## Quyền bỏ qua
 

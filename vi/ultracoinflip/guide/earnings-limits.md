@@ -269,7 +269,7 @@ Toàn bộ nội dung tin nhắn nằm trong `messages_<lang>.yml`, mục `comma
 | Chu kỳ | Theo ngày và theo tuần | Ngày, tuần, tháng, 24 giờ trượt hoặc 7 ngày trượt |
 | Hạn mức cao hơn cho nhóm | Không | Có, qua quyền |
 | Quyền bỏ qua | `ultracoinflip.bypass.bettinglimit` | Không có |
-| Giữ mức đã dùng sau khi khởi động lại | Không | Có |
+| Giữ mức đã dùng sau khi khởi động lại | Có | Có |
 | Mục cấu hình | `betting-limits` | `earnings-limit` |
 | ID của Vault | `money` | `vault` (`money` cũng dùng được) |
 

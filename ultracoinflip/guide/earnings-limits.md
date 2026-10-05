@@ -269,7 +269,7 @@ All texts are in `messages_<lang>.yml` under `command:`. Their keys start with `
 | Periods | Daily and weekly | Daily, weekly, monthly, rolling 24 hours or rolling 7 days |
 | Higher caps for groups | No | Yes, with permissions |
 | Bypass permission | `ultracoinflip.bypass.bettinglimit` | None |
-| Usage kept after a restart | No | Yes |
+| Usage kept after a restart | Yes | Yes |
 | Config section | `betting-limits` | `earnings-limit` |
 | Vault ID | `money` | `vault` (`money` also works) |
 

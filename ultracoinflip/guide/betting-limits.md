@@ -39,8 +39,8 @@ The `coinsengine` and `placeholder` entries above are examples — they're comme
 - The limit is the maximum **cumulative** amount a player can bet within the period. It counts every bet regardless of the result: coinflips they create, coinflips they join, and bot games.
 - A bet is refused if it would take the player over their daily or weekly limit. The message shows the limit, how much they've already bet and how much is left.
 - Daily totals reset at midnight and weekly totals on Monday (server time).
-- A coinflip that is cancelled or refunded afterwards still counts toward the total.
-- Totals are kept in memory, so a server restart resets them. `/cf reload` does not.
+- A coinflip that is cancelled or that expires gives its amount back to the player's total.
+- Totals are stored in the plugin database, so they survive a restart. `/cf reload` does not reset them either.
 
 ## Bypass permission
 
