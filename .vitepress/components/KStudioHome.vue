@@ -157,10 +157,10 @@ let timer = null
 /* ── Live figures ──────────────────────────────────────── */
 // bStats, with a display floor so the page never reads emptier than reality.
 
-const SERVER_FLOOR = 300
-const PLAYER_FLOOR = 2000
-const serverCount = ref('300+')
-const playerCount = ref('2,000+')
+const SERVER_FLOOR = 400
+const PLAYER_FLOOR = 3000
+const serverCount = ref('400+')
+const playerCount = ref('3,000+')
 
 const figures = computed(() => [
   { key: 'servers', value: serverCount.value, label: isVI.value ? 'server đang chạy plugin KStudio' : 'servers running KStudio plugins' },
