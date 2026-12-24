@@ -54,6 +54,9 @@ Plain values are raw numbers with up to two decimals (e.g. `1500000`). `_formatt
 | `%coinflip_total_profit%` | Total profit across all tracked currencies |
 | `%coinflip_total_loss%` | Total losses across all tracked currencies |
 | `%coinflip_total_net%` | Total net profit across all tracked currencies |
+| `%coinflip_total_profit_formatted%` | Formatted total profit |
+| `%coinflip_total_loss_formatted%` | Formatted total losses |
+| `%coinflip_total_net_formatted%` | Formatted total net profit |
 
 These add up the raw numbers from money, PlayerPoints, TokenManager and BeastTokens. CoinsEngine and custom currencies are not included.
 

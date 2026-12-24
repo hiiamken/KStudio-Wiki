@@ -54,6 +54,9 @@ Giá trị thường là số thô, tối đa hai chữ số thập phân (vd `1
 | `%coinflip_total_profit%` | Tổng lợi nhuận của tất cả loại tiền được theo dõi |
 | `%coinflip_total_loss%` | Tổng thua của tất cả loại tiền được theo dõi |
 | `%coinflip_total_net%` | Lợi nhuận ròng tổng hợp của tất cả loại tiền được theo dõi |
+| `%coinflip_total_profit_formatted%` | Tổng lợi nhuận đã định dạng |
+| `%coinflip_total_loss_formatted%` | Tổng thua đã định dạng |
+| `%coinflip_total_net_formatted%` | Lợi nhuận ròng tổng hợp đã định dạng |
 
 Các placeholder này cộng dồn số thô của money, PlayerPoints, TokenManager và BeastTokens. Tiền tệ CoinsEngine và tiền tệ tùy chỉnh không được tính.
 
