@@ -20,7 +20,7 @@ Mỗi subcommand `/cf` có node quyền riêng. Tất cả mặc định `true`,
 | `ultracoinflip.command.delete` | `/cf delete` | `true` |
 | `ultracoinflip.command.history` | `/cf history` | `true` |
 | `ultracoinflip.command.leaderboard` | `/cf leaderboard` | `true` |
-| `ultracoinflip.command.settings` | `/cf settings` | `true` |
+| `ultracoinflip.command.settings` | `/cf settings`, `/cf toggle broadcasts` | `true` |
 | `ultracoinflip.command.stats` | `/cf stats` | `true` |
 | `ultracoinflip.command.help` | `/cf help` | `true` |
 | `ultracoinflip.command.info` | `/cf info` | `true` |

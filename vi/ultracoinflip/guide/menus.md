@@ -176,6 +176,18 @@ Filler phụ dùng được trong mọi file menu trừ `flipping.yml`.
 | `stats.yml` | `stats-gui.back.enabled` | Nút quay lại |
 | `flipping.yml` | `coinflip-gui.layout.player-slots.default.arrow-enabled` | Mũi tên trong hiệu ứng mặc định |
 
+### Đầu thống kê ở menu chính
+
+Bấm vào đầu người chơi trong danh sách coinflip sẽ mở menu cài đặt. Nếu chỉ muốn nó hiện thống kê, đặt trong `mainmenu.yml`:
+
+```yaml
+list-gui:
+  stats:
+    open-settings: false
+```
+
+Dòng "Click để mở Cài đặt" mặc định cũng được ẩn theo. Nếu bạn đã sửa lời dòng đó, hãy tự xoá nó ở `gui.mainmenu.stats-item.lore.lines` trong file ngôn ngữ. Lệnh `/cf settings` vẫn dùng được.
+
 ## Menu tạo ván
 
 ### Số tiền ban đầu

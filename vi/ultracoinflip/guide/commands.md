@@ -21,6 +21,7 @@ Tất cả lệnh dùng `/coinflip` hoặc alias `/cf`. Muốn thêm tên lệnh
 | `/coinflip private [on\|off]` | Bật/tắt chế độ private (chỉ người được mời mới vào được) |
 | `/coinflip history` | Xem lịch sử trò chơi |
 | `/cf settings` | Mở cài đặt thông báo cá nhân |
+| `/cf toggle broadcasts` | Bật/tắt cả hai loại thông báo chung của coinflip (game mới và kết quả) cho riêng bạn |
 | `/cf leaderboard` | Xem bảng xếp hạng người chơi |
 | `/cf stats` | Xem thống kê coinflip của bạn |
 | `/cf stats <player>` | Xem thống kê của người chơi khác |

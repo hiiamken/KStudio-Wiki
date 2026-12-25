@@ -185,6 +185,43 @@ leaderboard:
 &8Lần refresh tới: &e%coinflip_leaderboard_refresh_in%
 ```
 
+## Cài đặt người chơi
+
+| Placeholder | Mô tả |
+|---|---|
+| `%coinflip_setting_broadcasts%` | `true` nếu người chơi đang xem thông báo chung của coinflip, `false` nếu đã tắt |
+
+Giá trị là `true` khi còn ít nhất một trong hai loại thông báo chung đang bật. Dùng chung với `/cf toggle broadcasts` để đặt nút bật/tắt vào menu riêng của bạn.
+
+**Ví dụ DeluxeMenus:**
+
+```yaml
+  coinflip_broadcasts_on:
+    material: LIME_DYE
+    slot: 24
+    priority: 1
+    update: true
+    display_name: '&fCoinflip broadcasts: &aON'
+    view_requirement:
+      requirements:
+        enabled:
+          type: string equals
+          input: '%coinflip_setting_broadcasts%'
+          output: 'true'
+    left_click_commands:
+      - '[player] cf toggle broadcasts'
+      - '[refresh]'
+  coinflip_broadcasts_off:
+    material: GRAY_DYE
+    slot: 24
+    priority: 2
+    update: true
+    display_name: '&fCoinflip broadcasts: &cOFF'
+    left_click_commands:
+      - '[player] cf toggle broadcasts'
+      - '[refresh]'
+```
+
 ## Giới hạn thắng/thua
 
 Hiển thị tiến độ của người chơi so với [giới hạn thắng & thua](/vi/ultracoinflip/guide/earnings-limits).

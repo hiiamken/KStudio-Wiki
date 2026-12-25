@@ -185,6 +185,43 @@ leaderboard:
 &8Next refresh: &e%coinflip_leaderboard_refresh_in%
 ```
 
+## Player Settings
+
+| Placeholder | Description |
+|---|---|
+| `%coinflip_setting_broadcasts%` | `true` if the player sees coinflip broadcasts, `false` if they turned them off |
+
+It stays `true` while at least one of the two broadcast settings is on. Pair it with `/cf toggle broadcasts` to put a toggle button in your own menu.
+
+**DeluxeMenus example:**
+
+```yaml
+  coinflip_broadcasts_on:
+    material: LIME_DYE
+    slot: 24
+    priority: 1
+    update: true
+    display_name: '&fCoinflip broadcasts: &aON'
+    view_requirement:
+      requirements:
+        enabled:
+          type: string equals
+          input: '%coinflip_setting_broadcasts%'
+          output: 'true'
+    left_click_commands:
+      - '[player] cf toggle broadcasts'
+      - '[refresh]'
+  coinflip_broadcasts_off:
+    material: GRAY_DYE
+    slot: 24
+    priority: 2
+    update: true
+    display_name: '&fCoinflip broadcasts: &cOFF'
+    left_click_commands:
+      - '[player] cf toggle broadcasts'
+      - '[refresh]'
+```
+
 ## Earnings Limits
 
 Show a player's progress toward their [earnings & loss limits](/ultracoinflip/guide/earnings-limits).

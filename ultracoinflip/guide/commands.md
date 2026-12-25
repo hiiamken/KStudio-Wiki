@@ -21,6 +21,7 @@ All commands use `/coinflip` or the alias `/cf`. To add more names, list them un
 | `/coinflip private [on\|off]` | Toggle invite-only mode on your coinflip |
 | `/coinflip history` | View your personal game history |
 | `/cf settings` | Open player notification settings |
+| `/cf toggle broadcasts` | Turn both coinflip broadcasts (new games and results) on or off for yourself |
 | `/cf leaderboard` | View the top players leaderboard |
 | `/cf stats` | View your own coinflip statistics |
 | `/cf stats <player>` | View another player's statistics |

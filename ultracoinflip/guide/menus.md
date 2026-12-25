@@ -176,6 +176,18 @@ Set any of these to `false` to hide the button. Bedrock forms follow the same sw
 | `stats.yml` | `stats-gui.back.enabled` | Back button |
 | `flipping.yml` | `coinflip-gui.layout.player-slots.default.arrow-enabled` | Arrow in the default animation |
 
+### Stats head in the main menu
+
+Clicking the player head in the coinflip list opens the settings menu. To make it show the stats only, set this in `mainmenu.yml`:
+
+```yaml
+list-gui:
+  stats:
+    open-settings: false
+```
+
+The default "Click to open Settings" line is hidden as well. If you reworded that line, remove it yourself from `gui.mainmenu.stats-item.lore.lines` in your language file. `/cf settings` still works.
+
 ## Create menu
 
 ### Starting amount
