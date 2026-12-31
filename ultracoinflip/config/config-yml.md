@@ -298,43 +298,7 @@ With `enabled: false`, every coinflip is public. See [Private Coinflips & Invite
 
 ## Discord Webhook
 
-```yaml
-discord:
-  webhook:
-    enabled: false
-    url: "https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN"
-    username: "UltraCoinFlip"     # Empty = Discord's default name
-    avatar: ""                    # Image URL, empty = Discord's default avatar
-    min-amount: 0                 # Only post coinflips with a bet of at least this amount
-  message:                        # Game result post
-    content: ""                   # Plain text sent with the embed
-    embed:
-      enabled: true
-      title: "Coin Flip Result"
-      description: ""
-      color:                      # Embed color as RGB
-        r: 255
-        g: 165
-        b: 0
-      thumbnail: ""
-      fields:
-        - name: "Winner"
-          value: "**%winner%**"
-          inline: true
-        # Loser, Bet Amount and Winnings follow the same format
-      footer:
-        text: "UltraCoinFlip"
-        icon: ""
-      timestamp: true
-  game-created:
-    enabled: false                # Also post new coinflips (needs webhook.enabled)
-    message:
-      content: ""
-      embed:                      # Same options as the result embed, titled "New Coin Flip Created"
-        enabled: true
-```
-
-Result posts can use `%winner%`, `%loser%`, `%amount%`, `%taxed_amount%`, `%currency%` and `%symbol%`. New game posts can use `%player%`, `%amount%`, `%currency%` and `%symbol%`. PlaceholderAPI placeholders work in both. Send a test post with `/cf webhook test`. See [Discord Webhook](/ultracoinflip/guide/discord).
+Discord settings have their own file, `plugins/UltraCoinFlip/webhook.yml`. See [Discord Webhook](/ultracoinflip/guide/discord).
 
 ## Exploit Detection
 

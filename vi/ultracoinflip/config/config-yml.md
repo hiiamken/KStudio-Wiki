@@ -298,43 +298,7 @@ Với `enabled: false`, mọi coinflip đều công khai. Xem [Coinflip Riêng T
 
 ## Discord Webhook
 
-```yaml
-discord:
-  webhook:
-    enabled: false
-    url: "https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN"
-    username: "UltraCoinFlip"     # Để trống = tên mặc định của Discord
-    avatar: ""                    # Link ảnh, để trống = avatar mặc định của Discord
-    min-amount: 0                 # Chỉ đăng coinflip có tiền cược từ mức này trở lên
-  message:                        # Bài đăng kết quả
-    content: ""                   # Văn bản thường gửi kèm embed
-    embed:
-      enabled: true
-      title: "Coin Flip Result"
-      description: ""
-      color:                      # Màu embed dạng RGB
-        r: 255
-        g: 165
-        b: 0
-      thumbnail: ""
-      fields:
-        - name: "Winner"
-          value: "**%winner%**"
-          inline: true
-        # Loser, Bet Amount và Winnings có cùng dạng
-      footer:
-        text: "UltraCoinFlip"
-        icon: ""
-      timestamp: true
-  game-created:
-    enabled: false                # Đăng thêm coinflip mới tạo (cần webhook.enabled)
-    message:
-      content: ""
-      embed:                      # Tùy chọn giống embed kết quả, tiêu đề "New Coin Flip Created"
-        enabled: true
-```
-
-Bài kết quả dùng được `%winner%`, `%loser%`, `%amount%`, `%taxed_amount%`, `%currency%` và `%symbol%`. Bài game mới dùng được `%player%`, `%amount%`, `%currency%` và `%symbol%`. Cả hai đều hỗ trợ placeholder của PlaceholderAPI. Gửi bài thử bằng `/cf webhook test`. Xem [Discord Webhook](/vi/ultracoinflip/guide/discord).
+Cài đặt Discord nằm trong file riêng `plugins/UltraCoinFlip/webhook.yml`. Xem [Discord Webhook](/vi/ultracoinflip/guide/discord).
 
 ## Phát hiện khai thác
 

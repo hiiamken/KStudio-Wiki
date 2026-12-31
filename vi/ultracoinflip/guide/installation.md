@@ -30,6 +30,7 @@ Khởi động hoặc restart server. UltraCoinFlip sẽ tự động tạo các
 plugins/UltraCoinFlip/
   config.yml              ← cấu hình chính
   sounds.yml              ← cài đặt âm thanh
+  webhook.yml             ← cài đặt Discord webhook
   ultracoinflip.db        ← cơ sở dữ liệu SQLite (mặc định)
   langs/
     messages_en.yml       ← file ngôn ngữ tiếng Anh

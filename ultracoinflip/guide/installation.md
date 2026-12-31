@@ -30,6 +30,7 @@ Start or restart your server. UltraCoinFlip will generate its configuration file
 plugins/UltraCoinFlip/
   config.yml              ← main configuration
   sounds.yml              ← sound settings
+  webhook.yml             ← Discord webhook settings
   ultracoinflip.db        ← SQLite database (default)
   langs/
     messages_en.yml       ← English language file
